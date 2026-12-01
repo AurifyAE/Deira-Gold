@@ -115,7 +115,7 @@ const GoldKaratRate = ({ rates = [] }) => {
               textShadow: "0 0 15px rgba(212,175,55,0.25)",
             }}
           >
-            ₹ {formatPrice(item.rate)}
+            AED {formatPrice(item.rate)}
           </Typography>
 
           {/* Unit */}
